@@ -2,8 +2,7 @@
 
 > **Kumpulan Tugas Pendahuluan & Praktikum Struktur Data — Telkom University Surabaya**
 
-Repositori ini berisi dokumentasi dan implementasi kode C++ untuk mata kuliah Struktur Data, mencakup konsep dasar C++, manipulasi memori, hingga penerapan **Abstract Data Type (ADT)**.
-
+Repositori ini berisi dokumentasi dan implementasi kode C++ untuk mata kuliah Praktikum Struktur Data.
 ---
 
 ## 🛠️ Tools & Tech Stack
